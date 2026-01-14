@@ -242,10 +242,10 @@ if __name__ == "__main__":
         # Optional: Create default admin if not exists
         if not User.query.filter_by(email="admin@gmail.com").first():
             admin = User(
-                name="Admin",
-                username="admin",
-                email="admin@gmail.com",
-                password=generate_password_hash("admin123"),
+                name="",
+                username="",
+                email="",
+                password=generate_password_hash(""),
                 is_admin=True
             )
             db.session.add(admin)
